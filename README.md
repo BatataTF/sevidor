@@ -1,0 +1,2 @@
+# sevidor
+sevidor_mine
